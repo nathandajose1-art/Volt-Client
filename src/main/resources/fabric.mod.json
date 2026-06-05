@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "voltclient",
+  "version": "${version}",
+  "name": "Volt Client",
+  "description": "Volt Client is a polished Fabric client with low-latency input and hotbar responsiveness.",
+  "authors": ["Volt"],
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.voltclient.VoltClientEntrypoint"]
+  },
+  "depends": {
+    "fabricloader": ">=0.14.0",
+    "fabric": "*",
+    "minecraft": "1.21"
+  },
+  "mixins": [
+    "voltclient.mixins"
+  ]
+}

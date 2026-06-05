@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.voltclient.mixins",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "PerformanceMonitorMixin",
+    "ClientTickMixin",
+    "KeyBindingMixin",
+    "ClientConnectionMixin"
+  ],
+  "client": [
+    "AccessorClientPlayerInteractionManager"
+  ]
+}
